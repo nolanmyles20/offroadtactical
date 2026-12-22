@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>OFFROAD TACTICAL | Humvee Parts &amp; Custom Metalwork</title>
-  <meta name="description" content="Get to know Offroad Tactical, a Michigan-based business designing original Humvee parts and custom metalwork, from CAD concept to fabrication.">
+  <meta name="description" content="Offroad Tactical is a Michigan-based business developing Humvee parts, custom metalwork, formed tube and fluid line assemblies, prototypes and low-volume production.">
   <link rel="icon" href="/assets/favicon_ot_white.ico" sizes="any">
   <link rel="icon" type="image/png" href="/assets/favicon_ot_white.png" sizes="256x256">
   <link rel="apple-touch-icon" href="/assets/favicon_ot_white.png">
@@ -74,6 +74,28 @@
     @media(forced-colors:active) {
       .ot-about h2,.ot-about h3,.ot-about h4 {background:none;color:CanvasText}
     }
+    /* Tube forming capabilities — scoped within About Us. */
+    .ot-about .ot-tube-forming {scroll-margin-top:140px;border-top:1px solid #333}
+    .ot-about .ot-tube-forming .ot-intro {max-width:none}
+    .ot-about .ot-tube-forming .ot-intro p:not(.ot-eyebrow) {max-width:880px}
+    .ot-about .ot-tube-forming .ot-line-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #333}
+    .ot-about .ot-tube-forming .ot-line-card {min-width:0;border-right:1px solid #333;background:#0b0b0b}
+    .ot-about .ot-tube-forming .ot-line-card:last-child {border-right:0}
+    .ot-about .ot-tube-forming .ot-line-card img {aspect-ratio:3/2;object-fit:contain;background:#0a0a0a}
+    .ot-about .ot-tube-forming .ot-line-card figcaption {padding:22px clamp(16px,2vw,26px);color:#d0d0d0}
+    .ot-about .ot-tube-forming .ot-line-card figcaption h4 {margin:0 0 7px}
+    .ot-about .ot-tube-forming .ot-line-card figcaption p {font-size:14px;line-height:1.6;margin:0}
+    .ot-about .ot-tube-forming .ot-illustration-note {font-size:12px;line-height:1.6;color:#999;margin:0;padding:12px clamp(16px,3vw,36px);border-top:1px solid #333}
+    .ot-about .ot-tube-forming .ot-steps {gap:24px}
+    .ot-about .ot-tube-forming .ot-steps li {border-top:1px solid #444;padding-top:18px;min-width:0}
+    .ot-about .ot-tube-forming .ot-tube-cta {border-top:1px solid #333;margin-top:28px;padding-top:26px}
+    @media(max-width:800px) {
+      .ot-about .ot-tube-forming {scroll-margin-top:92px}
+      .ot-about .ot-tube-forming .ot-steps {gap:16px}
+      .ot-about .ot-tube-forming .ot-line-grid {grid-template-columns:1fr}
+      .ot-about .ot-tube-forming .ot-line-card {border-right:0;border-bottom:1px solid #333}
+      .ot-about .ot-tube-forming .ot-line-card:last-child {border-bottom:0}
+    }
   </style>
 </head>
 <body>
@@ -86,8 +108,10 @@
     <nav id="ot-site-menu" aria-label="Primary" hidden>
       <a href="/">Home</a>
       <a href="https://offroad-tactical.square.site">Shop</a>
+      <a href="/engraving.html">Custom Engraving</a>
       <a href="/gun-builder/">Gun Builder</a>
       <a href="/#about">About Us</a>
+      <a href="/#tube-forming">Tube Forming</a>
       <a href="/contact.html">Contact</a>
       <a href="/gallery.html">Gallery</a>
     </nav>
@@ -120,7 +144,7 @@
       </header>
       <div class="ot-row">
         <figure>
-          <img src="assets/humvee-cad.png" alt="Concept illustration of a Humvee transitioning from a blue CAD wireframe to a solid model" width="1672" height="941" loading="lazy" decoding="async">
+          <img src="assets/humvee-cad.PNG" alt="Concept illustration of a Humvee transitioning from a blue CAD wireframe to a solid model" width="1672" height="941" loading="lazy" decoding="async">
           <figcaption>Concept artwork illustrating the CAD design process.</figcaption>
         </figure>
         <div class="ot-copy">
@@ -138,10 +162,53 @@
           <p>Our hands-on approach connects what happens on the screen with what happens at the workbench. That connection helps us refine designs around the realities of fabrication and gives us a direct role in the details that define the final piece.</p>
         </div>
         <figure>
-          <img src="assets/stainless-welding.png" alt="Illustrative scene of TIG welding a formed stainless steel bracket" width="1672" height="941" loading="lazy" decoding="async">
+          <img src="assets/stainless-welding.PNG" alt="Illustrative scene of TIG welding a formed stainless steel bracket" width="1672" height="941" loading="lazy" decoding="async">
           <figcaption>Illustrative fabrication scene.</figcaption>
         </figure>
       </div>
+      <section id="tube-forming" class="ot-tube-forming" aria-labelledby="ot-tube-title">
+        <header class="ot-intro">
+          <p class="ot-eyebrow">03 / Manufacturing capabilities</p>
+          <h3 id="ot-tube-title">Tube forming &amp; fluid line manufacturing.</h3>
+          <p>From concept to finished assembly, Offroad Tactical develops custom formed tubing and fluid line assemblies for automotive, military vehicle, off-road and industrial applications.</p>
+          <p>Whether you need to reproduce an obsolete Humvee coolant line, develop a new line from a drawing or create a custom assembly from scratch, we can support your project from design and prototyping through low-volume production.</p>
+        </header>
+        <div class="ot-line-grid">
+          <figure class="ot-line-card">
+            <img src="assets/tube-forming-coolant.png" alt="Formed stainless steel coolant pipe with beaded hose connection ends" width="1536" height="1024" loading="lazy" decoding="async">
+            <figcaption><h4>Coolant &amp; heater lines</h4><p>Custom formed coolant pipes and beaded hose connection endforms.</p></figcaption>
+          </figure>
+          <figure class="ot-line-card">
+            <img src="assets/tube-forming-fuel.png" alt="Formed metal fuel line with a J2044-style quick-connect tube endform" width="1536" height="1024" loading="lazy" decoding="async">
+            <figcaption><h4>Fuel lines</h4><p>Formed fuel tubing and SAE J2044 quick-connect endform development.</p></figcaption>
+          </figure>
+          <figure class="ot-line-card">
+            <img src="assets/tube-forming-brake.png" alt="Formed brake hard line with male and female brake tube nuts and ISO-style flare ends" width="1536" height="1024" loading="lazy" decoding="async">
+            <figcaption><h4>Brake lines</h4><p>Formed brake tubing with application-specific male and female tube nuts and ISO flare configurations.</p></figcaption>
+          </figure>
+        </div>
+        <p class="ot-illustration-note">Illustrative component renderings; exact endform geometry, specifications and validation are determined by the application.</p>
+        <div class="ot-process">
+          <p class="ot-eyebrow">From concept to production</p>
+          <h3>Complete tube assembly development.</h3>
+          <p>We bring engineering, forming, assembly and verification together to develop components around your application, whether it is a single prototype or a small production run.</p>
+          <ol class="ot-steps">
+            <li><span class="ot-step-num">01 — DESIGN</span><h4>Design &amp; reverse engineering.</h4><p>Develop geometry from an existing sample, drawing, CAD model or application requirements. Review materials, routing, connections and fitment.</p></li>
+            <li><span class="ot-step-num">02 — FORMING</span><h4>Cutting &amp; tube bending.</h4><p>Prepare tubing and form the required bends and geometry around the installation and packaging requirements.</p></li>
+            <li><span class="ot-step-num">03 — ENDFORMING</span><h4>End forms &amp; connections.</h4><p>Develop beaded, flared and other application-specific tube end configurations to suit the mating components.</p></li>
+            <li><span class="ot-step-num">04 — ASSEMBLY</span><h4>Crimping &amp; assembly.</h4><p>Integrate rigid tubing, flexible hoses, fittings and crimped connections into complete fluid line assemblies.</p></li>
+            <li><span class="ot-step-num">05 — VERIFICATION</span><h4>Inspection &amp; leak testing.</h4><p>Verify dimensions, fit and assembly integrity. Establish leak-test and validation requirements appropriate to the intended application.</p></li>
+            <li><span class="ot-step-num">06 — PRODUCTION</span><h4>Prototypes &amp; low-volume runs.</h4><p>Support one-off development projects, obsolete replacement components and repeatable small-batch manufacturing.</p></li>
+          </ol>
+          <div class="ot-tube-cta">
+            <h4>Have a tube assembly that needs to be developed or reproduced?</h4>
+            <p>Send us your sample, drawings, intended application and approximate quantities so we can review your requirements and discuss a manufacturing solution. Safety-critical applications are subject to application-specific engineering and validation requirements.</p>
+            <div class="ot-buttons">
+              <a class="ot-button" href="/contact.html">Request a tube forming quote</a>
+            </div>
+          </div>
+        </div>
+      </section>
       <div class="ot-process">
         <p class="ot-eyebrow">Purpose in every part</p>
         <h3>Built around the Humvee.</h3>
@@ -152,6 +219,11 @@
           <li><span class="ot-step-num">03 — CRAFT</span><h4>Connect design and making.</h4><p>Understanding how a part will be cut, bent, and assembled helps turn a good concept into a practical fabrication project.</p></li>
         </ol>
       </div>
+      <section class="ot-process">
+        <h3>Custom engraving on metal and leather.</h3>
+        <p>Alongside our Humvee parts, we engrave custom hat patches and metal plaques. A shop logo reads differently on a small leather patch than it does on brushed stainless. Tell us what you want to mark, how much space you have, and how many pieces you need. We’ll use those details to quote the job.</p>
+        <a class="ot-button ot-button-secondary" href="/engraving.html">Explore engraving &amp; request a quote</a>
+      </section>
       <div class="ot-cta">
         <p class="ot-eyebrow">Your next project</p>
         <h3>Have an idea for your build?</h3>
@@ -167,6 +239,7 @@
     © 2026 OFFROAD TACTICAL
     <div class="footer-links">
       <a href="/#about">About Us</a>
+      <a href="/#tube-forming">Tube Forming</a>
       <a href="/terms.html">Terms of Service</a>
       <a href="/privacy.html">Privacy Policy</a>
       <a href="/refunds.html">Refund Policy</a>
