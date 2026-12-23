@@ -96,6 +96,14 @@
       .ot-about .ot-tube-forming .ot-line-card {border-right:0;border-bottom:1px solid #333}
       .ot-about .ot-tube-forming .ot-line-card:last-child {border-bottom:0}
     }
+    /* Homepage storefront entry — full-width, responsive link. */
+    .ot-shop-entry {margin:clamp(28px,4vw,56px) 0 clamp(28px,4vw,48px);width:100%;padding:0;background:transparent}
+    .ot-shop-entry .ot-shop-entry-button {box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:18px;min-height:clamp(88px,9vw,126px);width:100%;padding:20px 24px;background:#b6ff00;border:2px solid #101010;border-radius:4px;color:#080808;text-align:center;text-decoration:none;letter-spacing:.075em;font-family:inherit;font-size:clamp(30px,4vw,54px);font-weight:900;line-height:1.1;text-shadow:none;box-shadow:0 5px 0 #141414,0 10px 24px #0005;transition:background .15s ease,transform .15s ease,box-shadow .15s ease}
+    .ot-shop-entry .ot-shop-entry-button span {font-family:Arial,sans-serif;font-weight:700;line-height:1}
+    .ot-shop-entry .ot-shop-entry-button:hover {background:#d4ff70;color:#080808;transform:translateY(-2px);box-shadow:0 7px 0 #141414,0 12px 26px #0005}
+    .ot-shop-entry .ot-shop-entry-button:active {transform:translateY(2px);box-shadow:0 2px 0 #141414}
+    .ot-shop-entry .ot-shop-entry-button:focus-visible {outline:3px solid #fff;outline-offset:4px}
+    @media(prefers-reduced-motion:reduce) {.ot-shop-entry .ot-shop-entry-button {transition:none}}
   </style>
 </head>
 <body>
@@ -132,8 +140,8 @@
     </video>
   </section>
   <main class="container">
-    <section class="hero">
-      <h1>Looking for Tactical Truck Supplies or Range Supplies? We can do custom design and build!</h1>
+    <section class="ot-shop-entry" aria-label="Online shop">
+      <a class="ot-shop-entry-button" href="https://offroad-tactical.square.site">ENTER SHOP <span aria-hidden="true">→</span></a>
     </section>
     <section id="about" class="ot-about" aria-labelledby="ot-about-title">
       <header class="ot-intro">
