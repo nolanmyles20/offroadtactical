@@ -104,6 +104,20 @@
     .ot-shop-entry .ot-shop-entry-button:active {transform:translateY(2px);box-shadow:0 2px 0 #141414}
     .ot-shop-entry .ot-shop-entry-button:focus-visible {outline:3px solid #fff;outline-offset:4px}
     @media(prefers-reduced-motion:reduce) {.ot-shop-entry .ot-shop-entry-button {transition:none}}
+    /* Company announcement and expandable news section. */
+    .ot-about .ot-ffl-announcement {margin-top:28px;padding:20px 24px;border-left:4px solid #b6ff00;border-top:1px solid #333;border-bottom:1px solid #333;border-right:1px solid #333;background:#111}
+    .ot-about .ot-ffl-announcement h3 {font-size:clamp(22px,2.6vw,30px);margin:0 0 10px}
+    .ot-about .ot-ffl-announcement p:last-child {margin-bottom:0}
+    .ot-news .ot-intro {max-width:none;padding-bottom:28px}
+    .ot-news .ot-intro h2 {margin-bottom:10px}
+    .ot-news .ot-news-item {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:center;border-top:1px solid #333}
+    .ot-news .ot-news-item figure {background:#0b0b0b}
+    .ot-news .ot-news-item img {aspect-ratio:3/2;object-fit:contain}
+    .ot-news .ot-news-status {display:inline-block;padding:6px 12px;margin:0 0 16px;background:#b6ff00;color:#000;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+    @media(max-width:800px) {
+      .ot-news .ot-news-item {grid-template-columns:1fr}
+      .ot-about .ot-ffl-announcement {padding:18px}
+    }
   </style>
 </head>
 <body>
@@ -120,6 +134,7 @@
       <a href="/gun-builder/">Gun Builder</a>
       <a href="/#about">About Us</a>
       <a href="/#tube-forming">Tube Forming</a>
+      <a href="/#news">News</a>
       <a href="/contact.html">Contact</a>
       <a href="/gallery.html">Gallery</a>
     </nav>
@@ -149,6 +164,11 @@
         <h2 id="ot-about-title">Original designs.<br>Hands-on fabrication.</h2>
         <p>Offroad Tactical is a Michigan-based business focused on Humvee parts, practical upgrades, and custom metalwork. We bring design and fabrication together to turn ideas into parts with a clear purpose.</p>
         <p>Our approach starts with the details: what a part needs to accomplish, how it mounts, how it fits the vehicle, and how it can be manufactured. From the first concept to the finished piece, we care about both function and appearance.</p>
+        <aside class="ot-ffl-announcement" aria-labelledby="ot-ffl-title">
+          <p class="ot-eyebrow">Company announcement</p>
+          <h3 id="ot-ffl-title">Now a Federal Firearms Licensee (FFL).</h3>
+          <p>Offroad Tactical has recently acquired its Federal Firearms License, expanding our business to include firearm-related needs and inquiries. All firearm-related services are subject to applicable laws and requirements.</p>
+        </aside>
       </header>
       <div class="ot-row">
         <figure>
@@ -242,12 +262,31 @@
         </div>
       </div>
     </section>
+    <section id="news" class="ot-about ot-news" aria-labelledby="ot-news-title">
+      <header class="ot-intro">
+        <h2 id="ot-news-title">Latest News</h2>
+        <p>Upcoming products and new developments from Offroad Tactical.</p>
+      </header>
+      <article class="ot-news-item">
+        <figure>
+          <img src="assets/tube-forming-coolant.png" alt="Illustrative preview of a formed stainless coolant pipe" width="1536" height="1024" loading="lazy" decoding="async">
+          <figcaption>Concept illustration — final product and kit details to be announced.</figcaption>
+        </figure>
+        <div class="ot-copy">
+          <span class="ot-news-status">Coming Soon</span>
+          <h3>Humvee Heater Core Stainless Upgrade Piping &amp; Kits</h3>
+          <p>We are developing stainless steel upgrade piping for the Humvee heater core. Individual piping and complete kits are planned to be available soon.</p>
+          <p>Stay tuned for product details, fitment information and availability.</p>
+        </div>
+      </article>
+    </section>
   </main>
   <footer class="footer">
     © 2026 OFFROAD TACTICAL
     <div class="footer-links">
       <a href="/#about">About Us</a>
       <a href="/#tube-forming">Tube Forming</a>
+      <a href="/#news">News</a>
       <a href="/terms.html">Terms of Service</a>
       <a href="/privacy.html">Privacy Policy</a>
       <a href="/refunds.html">Refund Policy</a>
